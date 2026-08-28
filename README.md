@@ -43,14 +43,22 @@ Quiet profile. Loud terminal.
 
 ---
 
-## work
+## tools
+
+Open-source utilities from LMG Studio — small, local, made to teach by running.
 
 | project | what it is |
 | :--- | :--- |
-| [kirankiran](https://github.com/kirankiran1234/kirankiran) | JavaScript tools |
-| [bottodir](https://github.com/kirankiran1234/bottodir) | Discord v13 utility bot |
-| [volyx](https://github.com/kirankiran1234/volyx) | server / shell tooling |
-| [VPS](https://github.com/kirankiran1234/VPS) | server setup |
+| [cidr-kitchen](https://github.com/kirankiran1234/cidr-kitchen) | IPv4 subnetting explained in one command |
+| [cron-human](https://github.com/kirankiran1234/cron-human) | cron → English (and back) |
+| [log-tint](https://github.com/kirankiran1234/log-tint) | colorize logs so errors jump out |
+| [dotenv-guard](https://github.com/kirankiran1234/dotenv-guard) | catch secrets before `git push` |
+| [git-oops](https://github.com/kirankiran1234/git-oops) | safest undo for the git mistake you just made |
+| [http-lab](https://github.com/kirankiran1234/http-lab) | local HTTP classroom |
+| [port-name](https://github.com/kirankiran1234/port-name) | name listening ports on your own machine |
+| [uptime-postcard](https://github.com/kirankiran1234/uptime-postcard) | tiny self-hosted status page |
+| [yaml-sane](https://github.com/kirankiran1234/yaml-sane) | friendly YAML smell-check |
+| [retry-kit](https://github.com/kirankiran1234/retry-kit) | retry with backoff in JS, Python, C++ |
 
 ---
 
