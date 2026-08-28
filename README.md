@@ -1,60 +1,67 @@
 <div align="center">
 
-  <img src="assets/banner.png" alt="LMG — kirankiran1234" width="100%" />
+  <img src="assets/logo.png" alt="LMG Studio" width="280" />
 
   <br />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&width=620&lines=hey%2C+I'm+LMG;building+bots%2C+tools+%26+systems;JavaScript+%C2%B7+Shell+%C2%B7+Discord+%C2%B7+VPS" alt="typing headline" />
+  <img src="assets/banner.png" alt="LMG Studio" width="100%" />
 
   <br />
 
-  <img src="assets/divider.svg" alt="" width="420" />
+  <img src="assets/tagline.svg" alt="LMG works on networking, datacenter and servers. Dev in JavaScript, C++ and Python." width="920" />
+
+  <br />
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=7DD3FC&center=true&vCenter=true&width=740&lines=Networking+%C2%B7+Datacenter+%C2%B7+Servers;JavaScript+%C2%B7+C%2B%2B+%C2%B7+Python;LMG+Studio" alt="typing headline" />
 
   <br /><br />
 
-  <img src="https://komarev.com/gpvc/?username=kirankiran1234&label=profile%20views&color=9b5cff&style=for-the-badge" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/kirankiran1234?label=followers&style=for-the-badge&color=00f5d4" alt="followers" />
-  <img src="https://img.shields.io/badge/status-online-00f5d4?style=for-the-badge" alt="status" />
-  <img src="https://img.shields.io/badge/timezone-IST-9b5cff?style=for-the-badge" alt="timezone" />
+  <img src="https://komarev.com/ghpvc/?username=kirankiran1234&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/kirankiran1234?label=FOLLOWERS&style=for-the-badge&color=22d3ee" alt="followers" />
+  <img src="https://img.shields.io/badge/STACK-JS%20%7C%20C%2B%2B%20%7C%20PYTHON-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="stack" />
+  <img src="https://img.shields.io/badge/FOCUS-NETWORKING%20%26%20SERVERS-7c3aed?style=for-the-badge" alt="focus" />
 
 </div>
 
 <br />
 
-```ascii
-┌─────────────────────────────────────────────────────────┐
-│  LMG  ·  kirankiran1234                                 │
-│  discord bots  ·  javascript  ·  linux / vps            │
-│  shipping small tools that actually run                 │
-└─────────────────────────────────────────────────────────┘
-```
+<p align="center">
+  <b>LMG works on networking, datacenters and servers — and develops in JavaScript, C++ and Python.</b>
+</p>
 
-I build bots, scripts, and server-side tools — mostly JavaScript, Discord, and Linux. Quiet profile, loud terminal.
+<p align="center">
+  Building the infrastructure layer: racks, routes, uptime, then the code that runs on it.
+</p>
 
 ---
 
 ## about
 
+**LMG Studio** is where networking meets software.
+
+I work on **datacenter and server** setups — Linux, VPS, routing, uptime — and I write the tools that sit on top of that stack.
+
 - **alias** — LMG
-- **building** — Discord bots, JS tools, VPS / shell workflows
-- **vibe** — dark UI, clean code, ship it
-- **currently** — polishing projects under [LmgStudios](https://github.com/kirankiran1234/LmgStudios)
+- **studio** — [LmgStudios](https://github.com/kirankiran1234/LmgStudios)
+- **ops** — networking · datacenter · servers · Linux
+- **dev** — JavaScript · C++ · Python
+- **also** — Discord bots, shell tooling, systems scripts
 
 ---
 
 ## stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,bash,linux,git,github,discord,py,go,vscode" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=js,cpp,py,nodejs,linux,bash,git,github,discord,html,css,vscode" alt="tech stack" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.js" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Networking-22d3ee?style=for-the-badge&logo=cisco&logoColor=black" alt="Networking" />
 </p>
 
 ---
@@ -62,32 +69,11 @@ I build bots, scripts, and server-side tools — mostly JavaScript, Discord, and
 ## featured
 
 <div align="center">
-  <table>
-    <tr>
-      <td>
-        <a href="https://github.com/kirankiran1234/kirankiran">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=kirankiran1234&repo=kirankiran&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=9b5cff&text_color=c9d1d9" alt="kirankiran" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/kirankiran1234/bottodir">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=kirankiran1234&repo=bottodir&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=9b5cff&text_color=c9d1d9" alt="bottodir" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/kirankiran1234/LmgStudios">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=kirankiran1234&repo=LmgStudios&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=9b5cff&text_color=c9d1d9" alt="LmgStudios" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/kirankiran1234/volyx">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=kirankiran1234&repo=volyx&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=9b5cff&text_color=c9d1d9" alt="volyx" />
-        </a>
-      </td>
-    </tr>
-  </table>
+  <a href="https://github.com/kirankiran1234/kirankiran"><img src="assets/card-kirankiran.svg" alt="kirankiran" /></a>
+  <a href="https://github.com/kirankiran1234/bottodir"><img src="assets/card-bottodir.svg" alt="bottodir" /></a>
+  <br />
+  <a href="https://github.com/kirankiran1234/LmgStudios"><img src="assets/card-lmgstudios.svg" alt="LmgStudios" /></a>
+  <a href="https://github.com/kirankiran1234/volyx"><img src="assets/card-volyx.svg" alt="volyx" /></a>
 </div>
 
 ---
@@ -95,46 +81,24 @@ I build bots, scripts, and server-side tools — mostly JavaScript, Discord, and
 ## stats
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=kirankiran1234&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=9b5cff&text_color=c9d1d9&count_private=true" alt="GitHub stats" />
-  <img height="180" src="https://streak-stats.demolab.com?user=kirankiran1234&theme=tokyonight&hide_border=true&background=0d1117&ring=00f5d4&fire=9b5cff&currStreakLabel=00f5d4" alt="GitHub streak" />
+  <img src="assets/stats-board.svg" alt="LMG stats" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kirankiran1234&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&text_color=c9d1d9" alt="top languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kirankiran1234&theme=tokyo-night&hide_border=true&area=true&custom_title=contribution%20graph" alt="activity graph" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kirankiran1234&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" alt="trophies" />
-</div>
-
----
-
-## contribution snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kirankiran1234/kirankiran1234/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kirankiran1234/kirankiran1234/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution snake" src="https://raw.githubusercontent.com/kirankiran1234/kirankiran1234/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Repos-15-22d3ee?style=for-the-badge&logo=github" alt="repos" />
+  <img src="https://img.shields.io/github/languages/count/kirankiran1234/kirankiran?label=Languages&style=for-the-badge&color=7c3aed" alt="languages" />
+  <img src="https://img.shields.io/badge/Timezone-IST-0d1117?style=for-the-badge" alt="timezone" />
+</p>
 
 ---
 
 <div align="center">
 
-  <img src="assets/divider.svg" alt="" width="420" />
-
-  <br /><br />
-
-  *less noise. more commits.*
+  *networking. datacenter. servers. then the code.*
 
   <br />
 
   [![GitHub](https://img.shields.io/badge/github-kirankiran1234-0d1117?style=for-the-badge&logo=github)](https://github.com/kirankiran1234)
+  [![LMG Studio](https://img.shields.io/badge/LMG-Studio-7c3aed?style=for-the-badge)](https://github.com/kirankiran1234/LmgStudios)
 
 </div>
