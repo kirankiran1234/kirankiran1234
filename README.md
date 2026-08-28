@@ -61,6 +61,44 @@ Open-source utilities from LMG Studio — small, local, made to teach by running
 | [yaml-sane](https://github.com/kirankiran1234/yaml-sane) | friendly YAML smell-check |
 | [retry-kit](https://github.com/kirankiran1234/retry-kit) | retry with backoff in JS, Python, C++ |
 
+<details>
+<summary><b>30 more ops tools</b> (click to expand)</summary>
+
+| project | what it is |
+| :--- | :--- |
+| [fail2ban-explain](https://github.com/kirankiran1234/fail2ban-explain) | explain fail2ban bans in English |
+| [nginx-doctor](https://github.com/kirankiran1234/nginx-doctor) | smell-check nginx configs |
+| [ssl-countdown](https://github.com/kirankiran1234/ssl-countdown) | days left on your TLS certs |
+| [docker-gc-safe](https://github.com/kirankiran1234/docker-gc-safe) | dry-run Docker junk |
+| [ufw-story](https://github.com/kirankiran1234/ufw-story) | explain UFW like a human |
+| [systemd-why](https://github.com/kirankiran1234/systemd-why) | why a service died |
+| [disk-hotspots](https://github.com/kirankiran1234/disk-hotspots) | fattest directories |
+| [env-redact-diff](https://github.com/kirankiran1234/env-redact-diff) | diff .env without leaking secrets |
+| [jwt-peek](https://github.com/kirankiran1234/jwt-peek) | decode JWT locally |
+| [port-wait](https://github.com/kirankiran1234/port-wait) | wait until a port is open |
+| [healthcheck-http](https://github.com/kirankiran1234/healthcheck-http) | HTTP probe with retries |
+| [compose-ports](https://github.com/kirankiran1234/compose-ports) | ports from docker-compose |
+| [cidr-clash](https://github.com/kirankiran1234/cidr-clash) | overlapping subnets |
+| [git-large](https://github.com/kirankiran1234/git-large) | huge files in git |
+| [make-service](https://github.com/kirankiran1234/make-service) | generate systemd units |
+| [proc-eaters](https://github.com/kirankiran1234/proc-eaters) | CPU/RAM hogs from /proc |
+| [backup-smart](https://github.com/kirankiran1234/backup-smart) | tar without node_modules |
+| [cron-next](https://github.com/kirankiran1234/cron-next) | next cron fire times |
+| [hosts-guard](https://github.com/kirankiran1234/hosts-guard) | audit /etc/hosts |
+| [tls-probe](https://github.com/kirankiran1234/tls-probe) | inspect your TLS cert |
+| [journal-tint](https://github.com/kirankiran1234/journal-tint) | colorize journalctl |
+| [egg-lint](https://github.com/kirankiran1234/egg-lint) | lint Pterodactyl eggs |
+| [redis-local](https://github.com/kirankiran1234/redis-local) | ping localhost Redis |
+| [markdown-toc](https://github.com/kirankiran1234/markdown-toc) | README table of contents |
+| [changelog-git](https://github.com/kirankiran1234/changelog-git) | CHANGELOG from git log |
+| [hash-kind](https://github.com/kirankiran1234/hash-kind) | guess hash type (no cracking) |
+| [nginx-access-top](https://github.com/kirankiran1234/nginx-access-top) | top IPs from access logs |
+| [wings-pulse](https://github.com/kirankiran1234/wings-pulse) | Wings node health |
+| [slo-math](https://github.com/kirankiran1234/slo-math) | downtime budget for an SLO |
+| [json-snip](https://github.com/kirankiran1234/json-snip) | pretty JSON + dotted path |
+
+</details>
+
 ---
 
 <div align="center">
