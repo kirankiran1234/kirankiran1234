@@ -49,6 +49,7 @@ Open-source utilities from LMG Studio — small, local, made to teach by running
 
 | project | what it is |
 | :--- | :--- |
+| [lmg-cmd](https://github.com/kirankiran1234/lmg-cmd) | Ubuntu menu: refresh Pterodactyl without wiping DB, Blueprint, extract packs |
 | [cidr-kitchen](https://github.com/kirankiran1234/cidr-kitchen) | IPv4 subnetting explained in one command |
 | [cron-human](https://github.com/kirankiran1234/cron-human) | cron → English (and back) |
 | [log-tint](https://github.com/kirankiran1234/log-tint) | colorize logs so errors jump out |
